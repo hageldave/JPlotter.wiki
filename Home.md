@@ -5,3 +5,7 @@
 ~14.000 instances, 7 classes
 
 [[images/statlog_viz.png]]
+
+### 2D Vector Field
+[[images/vectorfield_viz.png]]
+
