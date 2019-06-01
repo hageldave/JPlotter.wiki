@@ -9,3 +9,5 @@
 ### 2D Vector Field
 [[images/vectorfield_viz.png]]
 
+### [Iris Dataset](https://archive.ics.uci.edu/ml/datasets/iris) - Scatter Plot Matrix
+[[images/iris_viz.png]]
