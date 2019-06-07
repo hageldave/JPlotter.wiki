@@ -14,4 +14,4 @@
 ### [Statlog (Shuttle) Dataset](https://archive.ics.uci.edu/ml/datasets/Statlog+(Shuttle))
 ~14.000 instances, 7 classes
 
-[[images/statlog_viz.png]]
+[[images/statlog_viz.gif]]
