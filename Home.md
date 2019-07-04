@@ -10,16 +10,19 @@ When your system's OpenGL implementation is **Mesa 3D** (as most likely with an 
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IrisViz"```
 
 [[images/iris_viz.png]]
+[**SVG export**](svg/iris_export.svg)
 
 ### 2D Vector Field
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.VectorFieldViz"```
 
 [[images/vectorfield_viz.png]]
+[**SVG export**](svg/vectorfield_export.svg)
 
 ### Contour (Iso) Lines
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IsolinesViz"```
 
 [[images/isolines_viz.png]]
+[**SVG export (1.3MB)**](/home/david/git/JPlotter.wiki/svg/contour_export.svg)
 
 ### [Statlog (Shuttle) Dataset](https://archive.ics.uci.edu/ml/datasets/Statlog+(Shuttle))
 ~14.000 instances, 7 classes <br>
