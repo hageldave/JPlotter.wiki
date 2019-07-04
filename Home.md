@@ -9,20 +9,20 @@ When your system's OpenGL implementation is **Mesa 3D** (as most likely with an 
 ### [Iris Dataset](https://archive.ics.uci.edu/ml/datasets/iris) - Scatter Plot Matrix
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IrisViz"```
 
-[[images/iris_viz.png]]
-[**SVG export**](svg/iris_export.svg)
+[[images/iris_viz.png]]\
+[_SVG export_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/iris_export.svg?sanitize=true)
 
 ### 2D Vector Field
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.VectorFieldViz"```
 
-[[images/vectorfield_viz.png]]
-[**SVG export**](svg/vectorfield_export.svg)
+[[images/vectorfield_viz.png]]\
+[_SVG export_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/vectorfield_export.svg?sanitize=true)
 
 ### Contour (Iso) Lines
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IsolinesViz"```
 
-[[images/isolines_viz.png]]
-[**SVG export (1.3MB)**](/home/david/git/JPlotter.wiki/svg/contour_export.svg)
+[[images/isolines_viz.png]]\
+[_SVG export (1.3MB)_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/contour_export.svg?sanitize=true)
 
 ### [Statlog (Shuttle) Dataset](https://archive.ics.uci.edu/ml/datasets/Statlog+(Shuttle))
 ~14.000 instances, 7 classes <br>
