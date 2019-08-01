@@ -1,7 +1,7 @@
 ## Default Color Maps
 
 JPlotter comes with a default set of color maps which are enumerated in the enum [`DefaultColorMap`](https://github.com/hageldave/JPlotter/blob/master/jplotter/src/main/java/hageldave/jplotter/color/DefaultColorMap.java).
-Since its hard to get an idea of how these look like just by their names, they are illustrated in the following.
+Since it's hard to get an idea of how these look like just by their names, they are illustrated in the following.
 
 ### Sequential Color Maps
 
