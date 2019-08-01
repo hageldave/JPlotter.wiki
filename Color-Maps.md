@@ -30,11 +30,12 @@ Since its hard to get an idea of how these look like just by their names, they a
 
 ### Qualitative (Categorical) Color Maps
 
-[[images/colormaps/Q_12_PAIRED.png]]\
-[[images/colormaps/Q_12_SET3.png]]\
-[[images/colormaps/Q_9_PASTEL1.png]]\
-[[images/colormaps/Q_9_SET1.png]]\
-[[images/colormaps/Q_8_ACCENT.png]]\
 [[images/colormaps/Q_8_DARK2.png]]\
+[[images/colormaps/Q_8_SET2.png]]\
 [[images/colormaps/Q_8_PASTEL2.png]]\
-[[images/colormaps/Q_8_SET2.png]]
+[[images/colormaps/Q_8_ACCENT.png]]\
+[[images/colormaps/Q_9_SET1.png]]\
+[[images/colormaps/Q_9_PASTEL1.png]]\
+[[images/colormaps/Q_12_PAIRED.png]]\
+[[images/colormaps/Q_12_SET3.png]]
+
