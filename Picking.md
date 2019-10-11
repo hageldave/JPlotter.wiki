@@ -8,3 +8,8 @@ A way easier technique (that JPlotter supports out of the box) is called **picki
 | visible render | picking color render |
 | --- | --- |
 | [[images/scatter_color.png]] | [[images/scatter_pick.png]] |
+
+In the table above you can see how the picking color rendering looks like compared to the normal rendering. It can be seen that only the points of the scatter plot are rendered in picking color which is due to all other elements (e.g. the coordinate system lines) have transparent a transparent picking color. By default every element's picking color is transparent. It may seem as if most of the elements in the picking rendering are of the same color, but in fact each point is colored differently (the colors range from `0x000001` to `0x000096` in hexadecimal RGB).
+
+## Getting the pixel value
+In order to get the color of a pixel within an `FBOCanvas` you can use the method `getPixel(int x, int y, boolean picking, int areaSize)`. This method lets you specify if you want to know the picking color or the actual color as well as an area size. The area size parameter is used to read pixels in a whole area around the specified (x,y) location and the method will then return the most prominent color in that area. This allows for a bit of inaccuracy when dealing with mouse inputs, since the user may have clicked just a few pixels off target.
