@@ -34,3 +34,6 @@ The picking colors are specified as integers which are interpreted as an RGB val
 | bits 31..24 | bits 23..16 | bits 15..8 | bits 7..0 |
 
 So the opaque color red is `0xffff0000` as hexadecimal integer, green is `0xff00ff00`, black is `0xff000000` and invisible is `0x0 = 0`. Transparent colors are not allowed for picking since they would blend during rendering when overlapping and result in a new color which is why you dont have to specify the alpha channel when using the `setPickColor(int pickColor)` methods. This allows you to use the integers within `[0x1 .. 0xffffff]` ( in decimal `[1 .. 16777215]`) as values for picking colors and 0 as the value for no color assigned since that's completely transparent, which leaves you with roughly 16.7 million color IDs.
+
+Since generating and managing these integer IDs together with their mappings is a bit tedious, the
+`PickingRegistry` class can be used to generate unique picking colors and remember a corresponding object for each. When doing so you don't need to think about all these bits and stuff from 5 seconds ago, sorry for even mentioning it.
