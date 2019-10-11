@@ -1,1 +1,1 @@
-# Picking - How to find out what has just been clicked
+# Picking - What did I just click?
