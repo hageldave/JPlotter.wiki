@@ -1,4 +1,4 @@
-# Gallery
+# Sample Visualizations
 Impressions on what can be done with JPlotter and how it looks like.
 Most of the visualizations shown here are from the [test directory](https://github.com/hageldave/JPlotter/tree/master/jplotter/src/test/java/hageldave/jplotter) 
 of JPlotter which contains examples and proof of concept code. Feel free to run these little programs yourself, if possible a maven exec command is supplied.
