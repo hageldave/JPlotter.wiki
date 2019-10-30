@@ -12,5 +12,5 @@ Of course these objects are not mutually exclusive but can be combined and used 
 To maintain the freedom to build custom plots by using this alphabet, JPlotter does not offer classes like _ScatterPlot_, _XYLineGraph_, _ContourPlot_ or _Histogram_. 
 Such classes would quickly start being inadequate or not customizable enough for your needs, so instead JPlotter offers you a **canvas** or **coordinate system** for you to place your points, lines and areas to your liking.
 
-Of course this takes away the convenience of quickly plotting some data in a standard chart of your choice, but that is not what JPlotter is intended for, you can just use excel for that.
+Of course this takes away the convenience of quickly plotting some data in a standard chart of your choice, but that is not what JPlotter is intended for.
 JPlotter is for you if you want to build custom plots or interactive visualization tools, and for this purpose it exposes a more general API.
