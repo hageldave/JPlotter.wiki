@@ -14,3 +14,4 @@ Such classes would quickly start being inadequate or not customizable enough for
 
 Of course this takes away the convenience of quickly plotting some data in a standard chart of your choice, but that is not what JPlotter is intended for.
 JPlotter is for you if you want to build custom plots or interactive visualization tools, and for this purpose it exposes a more general API.
+Still a standard plotting library could be build using JPlotter, it would just be the next level of abstraction.
