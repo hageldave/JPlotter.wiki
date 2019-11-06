@@ -86,4 +86,5 @@ TrianglesRenderer areaContent = new TrianglesRenderer();
 areaContent.addItemToRender(areaA);
 // append the line renderer to the triangle renderer and use as new content
 canvas.setContent(areaContent.withAppended(lineContent));
+canvas.scheduleRepaint();
 ```
