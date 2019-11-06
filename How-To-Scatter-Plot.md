@@ -1,6 +1,8 @@
 # How To Create a Scatter Plot
 Here is a short example on how to create and display a scatter plot.
 
+[[images/howto_scatterplot.png]]
+
 ```java
 // generate or get data
 double[][] dataA = randomData(50);

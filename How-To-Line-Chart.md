@@ -1,6 +1,8 @@
 # How To Create a Line Chart
 Here is a short example on how to create and display a line chart.
 
+[[images/howto_linechart.png]]
+
 ```java
 // obtain data series
 double[] seriesA_y = randomData(20);
@@ -53,6 +55,9 @@ SwingUtilities.invokeLater(()->{
 
 If desired, we can also show the area under/over the curve.
 To do this we add the following lines.
+
+[[images/howto_linechart_area.png]]
+
 ```java
 // (optional) area under curve with transparency
 Triangles areaA = new Triangles();
