@@ -37,7 +37,7 @@ canvas.setContent(lineContent);
 // display within a JFrame
 JFrame frame = new JFrame();
 frame.getContentPane().add(canvas);
-frame.setTitle("scatterplot");
+frame.setTitle("linechart");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 frame.addWindowListener(new WindowAdapter() {
    @Override
