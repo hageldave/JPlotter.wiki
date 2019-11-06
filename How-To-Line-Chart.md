@@ -81,7 +81,9 @@ for(SegmentDetails segment: lineA.getSegments()){
       areaA.addTriangle(x2, y2, x1, 0, x2, 0).setColor(Color.RED);
    }
 }
+// use a TriangleRenderer for the Triangles
 TrianglesRenderer areaContent = new TrianglesRenderer();
 areaContent.addItemToRender(areaA);
+// append the line renderer to the triangle renderer and use as new content
 canvas.setContent(areaContent.withAppended(lineContent));
 ```
