@@ -55,6 +55,7 @@ canvas.setCoordinateView(-1,-1,1,1);
 CompleteRenderer content = new CompleteRenderer();
 content.addItemToRender(contourbands).addItemToRender(contourlines);
 canvas.setContent(content);
+
 // display within a JFrame
 JFrame frame = new JFrame();
 frame.getContentPane().add(canvas);
