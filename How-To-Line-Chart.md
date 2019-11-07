@@ -34,6 +34,7 @@ canvas.setCoordinateView(-1,-1,1,1);
 LinesRenderer lineContent = new LinesRenderer();
 lineContent.addItemToRender(lineA).addItemToRender(lineB);
 canvas.setContent(lineContent);
+
 // display within a JFrame
 JFrame frame = new JFrame();
 frame.getContentPane().add(canvas);
