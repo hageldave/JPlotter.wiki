@@ -25,18 +25,19 @@ for(int i=0; i<seriesA_y.length-1; i++){
 ArrayList<SegmentDetails> segmentsB = lineB.addLineStrip(seriesB_x, seriesB_y);
 segmentsB.forEach(seg->seg.setColor(Color.BLUE));
 // use a coordinate system for display
-CoordSysCanvas canvas = new CoordSysCanvas();
-canvas.setPreferredSize(new Dimension(700, 400));
-canvas.setBackground(Color.WHITE);
-canvas.setCoordinateView(-1,-1,1,1);
+CoordSysRenderer coordsys = new CoordSysRenderer();
+coordsys.setCoordinateView(-1,-1,1,1);
 // set the content renderer of the coordinate system 
 // we want to render Lines objects
 LinesRenderer lineContent = new LinesRenderer();
 lineContent.addItemToRender(lineA).addItemToRender(lineB);
-canvas.setContent(lineContent);
+coordsys.setContent(lineContent);
 
 // display within a JFrame
 JFrame frame = new JFrame();
+BlankCanvas canvas = new BlankCanvas().setRenderer(coordsys);
+canvas.setPreferredSize(new Dimension(700, 400));
+canvas.setBackground(Color.WHITE);
 frame.getContentPane().add(canvas);
 frame.setTitle("linechart");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -86,6 +87,6 @@ for(SegmentDetails segment: lineA.getSegments()){
 TrianglesRenderer areaContent = new TrianglesRenderer();
 areaContent.addItemToRender(areaA);
 // append the line renderer to the triangle renderer and use as new content
-canvas.setContent(areaContent.withAppended(lineContent));
+coordsys.setContent(areaContent.withAppended(lineContent));
 canvas.scheduleRepaint();
 ```

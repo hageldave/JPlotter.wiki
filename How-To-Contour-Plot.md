@@ -46,18 +46,19 @@ contourbands.setGlobalAlphaMultiplier(0.3);
 contourbands.getTriangleDetails().addAll(bandAB);
 contourbands.getTriangleDetails().addAll(bandBC);
 // use a coordinate system for display
-CoordSysCanvas canvas = new CoordSysCanvas();
-canvas.setPreferredSize(new Dimension(400, 400));
-canvas.setBackground(Color.WHITE);
-canvas.setCoordinateView(-1,-1,1,1);
+CoordSysRenderer coordsys = new CoordSysRenderer();
+coordsys.setCoordinateView(-1,-1,1,1);
 // set the content renderer of the coordinate system 
 // we want to render Lines and Triangles objects
 CompleteRenderer content = new CompleteRenderer();
 content.addItemToRender(contourbands).addItemToRender(contourlines);
-canvas.setContent(content);
+coordsys.setContent(content);
 
 // display within a JFrame
 JFrame frame = new JFrame();
+BlankCanvas canvas = new BlankCanvas().setRenderer(coordsys);
+canvas.setPreferredSize(new Dimension(400, 400));
+canvas.setBackground(Color.WHITE);
 frame.getContentPane().add(canvas);
 frame.setTitle("contourplot");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -82,8 +83,8 @@ In order to show colormap compliant contour bands, we need to create them a litt
 
 ```java
 /* we cheated a bit before when creating the contour bands,
- * we assumed the colormap to be linear between the 3 colors we extracted. 
- * Since the color map contains more piecewise linear segments in between
+ * we assumed the colormap to be linear and just used the
+ * 3 colors we extracted. Since the color map is not linear
  * we need to calculate bands for each step of the map so that
  * its color scheme is preserved.
  */

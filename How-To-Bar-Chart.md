@@ -26,15 +26,13 @@ for(int i=0; i<cases.length; i++){
    barRenderer.addItemToRender(bar);
 }
 // use a coordinate system for display
-CoordSysCanvas canvas = new CoordSysCanvas();
-canvas.setPreferredSize(new Dimension(500, 300));
-canvas.setBackground(Color.WHITE);
-canvas.setCoordinateView(0, -1, 1, cases.length);
+CoordSysRenderer coordsys = new CoordSysRenderer();
+coordsys.setCoordinateView(0, -1, 1, cases.length);
 // set the content renderer of the coordinate system 
-canvas.setContent(barRenderer);
+coordsys.setContent(barRenderer);
 // we need to change the tick marks labeling for the y axis
-TickMarkGenerator oldTickGen = canvas.getTickMarkGenerator();
-canvas.setTickMarkGenerator((min,max,desired,vert)->{
+TickMarkGenerator oldTickGen = coordsys.getTickMarkGenerator();
+coordsys.setTickMarkGenerator((min,max,desired,vert)->{
    if(!vert){
       return oldTickGen.genTicksAndLabels(min,max,desired,vert);
    }
@@ -46,11 +44,14 @@ canvas.setTickMarkGenerator((min,max,desired,vert)->{
    return Pair.of(ticks, cases);
 });
 // set axis labels
-canvas.setxAxisLabel("Score");
-canvas.setyAxisLabel("");
+coordsys.setxAxisLabel("Score");
+coordsys.setyAxisLabel("");
 
 // display within a JFrame
 JFrame frame = new JFrame();
+BlankCanvas canvas = new BlankCanvas().setRenderer(coordsys);
+canvas.setPreferredSize(new Dimension(500, 300));
+canvas.setBackground(Color.WHITE);
 frame.getContentPane().add(canvas);
 frame.setTitle("barchart");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);

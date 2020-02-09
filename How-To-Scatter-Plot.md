@@ -22,18 +22,19 @@ for(double[] entry: dataB){
    pointsB.addPoint(entry[0],entry[1]).setColor(Color.GRAY);
 }
 // use a coordinate system for display
-CoordSysCanvas canvas = new CoordSysCanvas();
-canvas.setPreferredSize(new Dimension(400, 400));
-canvas.setBackground(Color.WHITE);
-canvas.setCoordinateView(-1,-1,1,1);
+CoordSysRenderer coordsys = new CoordSysRenderer();
+coordsys.setCoordinateView(-1,-1,1,1);
 // set the content renderer of the coordinate system 
 // we want to render Points objects
 PointsRenderer content = new PointsRenderer();
 content.addItemToRender(pointsB).addItemToRender(pointsA);
-canvas.setContent(content);
+coordsys.setContent(content);
 
 // display within a JFrame
 JFrame frame = new JFrame();
+BlankCanvas canvas = new BlankCanvas().setRenderer(coordsys);
+canvas.setPreferredSize(new Dimension(400, 400));
+canvas.setBackground(Color.WHITE);
 frame.getContentPane().add(canvas);
 frame.setTitle("scatterplot");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
