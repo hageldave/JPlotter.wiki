@@ -9,17 +9,23 @@ When your system's OpenGL implementation is **Mesa 3D** (as most likely with an 
 ### [Iris Dataset](https://archive.ics.uci.edu/ml/datasets/iris) - Scatter Plot Matrix
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IrisViz"```
 
+optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS)
+
 [[images/iris_viz.png]]\
 [_SVG export_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/iris_export.svg?sanitize=true)
 
 ### 2D Vector Field
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.VectorFieldViz"```
 
+optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS)
+
 [[images/vectorfield_viz.png]]\
 [_SVG export_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/vectorfield_export.svg?sanitize=true)
 
 ### Contour (Iso) Lines
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IsolinesViz"```
+
+optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS). **!Decreases performance notably!**
 
 [[images/isolines_viz.png]]\
 [_SVG export (1.3MB)_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/contour_export.svg?sanitize=true)
