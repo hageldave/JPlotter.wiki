@@ -29,9 +29,3 @@ optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback renderin
 
 [[images/isolines_viz.png]]\
 [_SVG export (1.3MB)_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/contour_export.svg?sanitize=true)
-
-### [Statlog (Shuttle) Dataset](https://archive.ics.uci.edu/ml/datasets/Statlog+(Shuttle))
-~14.000 instances, 7 classes <br>
-```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.StatLogViz"```
-
-[[images/statlog_viz.gif]]
