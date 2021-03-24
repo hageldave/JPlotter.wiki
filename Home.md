@@ -9,9 +9,9 @@ I'm going to be a bit bold about this and claim that these objects are **points*
 
 A scatter plot for example consists of points, a line chart of lines, and a tree map of areas.
 Of course these objects are not mutually exclusive but can be combined and used for creating all kinds of plots.
-To maintain the freedom to build custom plots by using this alphabet, JPlotter does not offer classes like _ScatterPlot_, _XYLineGraph_, _ContourPlot_ or _Histogram_. 
-Such classes would quickly start being inadequate or not customizable enough for your needs, so instead JPlotter offers you a **canvas** or **coordinate system** for you to place your points, lines and areas to your liking.
+JPlotter is designed with the freedom in mind to build custom plots by using this alphabet.
+Therefore it exposes a quite general API.
+This takes away the convenience of quickly plotting some data in a standard chart of your choice, like _ScatterPlot_, _XYLineGraph_, _ContourPlot_ or _Histogram_.
+On the other hand it allows for the development of custom plots and sophisticated interactive visualization tools.
 
-Of course this takes away the convenience of quickly plotting some data in a standard chart of your choice, but that is not what JPlotter is intended for.
-JPlotter is for you if you want to build custom plots or interactive visualization tools, and for this purpose it exposes a more general API.
-Still a standard plotting library could be build using JPlotter, it would just be the next level of abstraction.
+In the future, however, JPlotter is going to feature ready to use and customizable standard plots for showcasing and illustrating its capabilities.
