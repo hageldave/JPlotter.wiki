@@ -35,19 +35,15 @@ coordsys.setContent(lineContent);
 
 // display within a JFrame
 JFrame frame = new JFrame();
-BlankCanvas canvas = new BlankCanvas().setRenderer(coordsys);
-canvas.setPreferredSize(new Dimension(700, 400));
-canvas.setBackground(Color.WHITE);
-frame.getContentPane().add(canvas);
+boolean useOpenGL = true;
+JPlotterCanvas canvas = useOpenGL ? new BlankCanvas() : new BlankCanvasFallback();
+canvas.setRenderer(coordsys);
+canvas.asComponent().setPreferredSize(new Dimension(700, 400));
+canvas.asComponent().setBackground(Color.WHITE);
+frame.getContentPane().add(canvas.asComponent());
 frame.setTitle("linechart");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-frame.addWindowListener(new WindowAdapter() {
-   @Override
-   public void windowClosing(WindowEvent e) {
-      // code to clean up opengl resources
-      canvas.runInContext(()->canvas.close());
-   }
-});
+canvas.addCleanupOnWindowClosingListener(frame);
 // make visible on AWT event dispatch thread
 SwingUtilities.invokeLater(()->{
    frame.pack();
