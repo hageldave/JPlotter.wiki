@@ -1,3 +1,5 @@
+# How to use the debugging tool 
+
 Here is a short example on how to use the debugging tool in JPlotter.
 
 ![image](https://user-images.githubusercontent.com/52721603/201929928-248642b7-e414-4710-81ad-c34f9a5e024f.png)
