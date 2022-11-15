@@ -1,4 +1,4 @@
-# How to use the debugging tool 
+# How to instantiate the debugging tool 
 
 Here is a short example on how to use the debugging tool in JPlotter.
 
