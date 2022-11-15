@@ -10,7 +10,7 @@ Here is a short example on how to use the debugging tool in JPlotter.
 
 ![image](https://user-images.githubusercontent.com/52721603/201929928-248642b7-e414-4710-81ad-c34f9a5e024f.png)
 
-### Using the debugger with a single canvas
+### Instantiating the debugger with a single canvas
 
 It can be used in any chart, as it just needs its underlying canvas object:
 
@@ -142,7 +142,7 @@ if("true".equals("true")) {
 // instantiating the debugger (this is the interesting part)
 DebuggerUI debugger = new DebuggerUI(canvas);
 ```
-### Using the debugger with multiple canvases at once
+### Instantiating the debugger with multiple canvases at once
 
 The debugger also supports handling multiple canvases in one window. Therefore, an array containing the canvases has to be passed to the DebuggerUIs' constructor.
 
