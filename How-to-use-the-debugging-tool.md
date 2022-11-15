@@ -160,3 +160,8 @@ DebuggerUI debuggerUI = new DebuggerUI(canvasCollection.toArray(new JPlotterCanv
 The debuggers window is basically split into two sections. The tree menu on the left, and the "manipulation" area on the right.
 The section on the right will be updated when a new renderer/renderable is selected, where its properties can then be manipulated.  
 There's also a "additional information" section at the bottom where properties are displayed that can't be manipulated in a useful way.
+
+# How it works internally
+
+See more information about the technical background in the corresponding issue #35.
+There it is also described how to extend the debugger so it takes additional properties into account.
