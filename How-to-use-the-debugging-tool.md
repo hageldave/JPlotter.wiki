@@ -163,5 +163,5 @@ There's also a "additional information" section at the bottom where properties a
 
 # How it works internally
 
-See more information about the technical background in the corresponding [issue 35](https://github.com/hageldave/JPlotter/issues/35).
+See more information about the technical background in the corresponding [issue #35](https://github.com/hageldave/JPlotter/issues/35).  
 There it is also described how to extend the debugger so it takes additional properties into account.
