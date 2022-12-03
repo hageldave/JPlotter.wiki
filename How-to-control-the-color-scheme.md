@@ -33,6 +33,6 @@ Custom color schemes are also supported. To use a custom color scheme, a `ColorS
 coordsys.setColorScheme(new ColorScheme(Color.BLACK, Color.DARK_GRAY, Color.LIGHT_GRAY, Color.WHITE, Color.RED));
 ```
 
-# Support for other renderers
+## Support for other renderers
 
 Currently only the CoordSysRenderer supports the ColorScheme API, but other upcoming renderers that are similar to the CoordSysRenderer will also support the ColorScheme. This Wiki entry will then be updated.
