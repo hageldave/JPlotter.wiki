@@ -5,7 +5,7 @@ In this wiki you will find various resources explaing concepts of JPlotter and h
 
 ## JPlotter's Spirit
 To express something visually we have a certain geometric language that we can speak and the alphabet of that language consists of a few geometric objects, the main building blocks for visualization so to say.
-We're going to be a bit bold about this and claim that these objects are **points** (or rather representations of that 1 dimensional object), **lines** and **area** (such as filled polygons).
+We're going to be a bit bold about this and claim that these objects are **points** (or rather representations of that 0 dimensional object), **lines** and **area** (such as filled polygons).
 
 A scatter plot for example consists of points, a line chart of lines, and a tree map of areas.
 Of course these objects are not mutually exclusive but can be combined and used for creating all kinds of plots.
