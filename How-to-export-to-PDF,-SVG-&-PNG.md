@@ -61,7 +61,7 @@ ImageSaver.saveImage(img.getRemoteBufferedImage(), "frame_export.png");
 
 A use case for an export like this would be the following frame:
 
-![image](https://user-images.githubusercontent.com/52721603/203335898-11e741af-5fc1-4e5a-a531-968930600b06.png)
+[[images/export_vectorfield.png]]\
 
 In an export both the slider at the bottom and the canvas will be contained.
 

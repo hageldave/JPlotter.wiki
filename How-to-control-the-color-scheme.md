@@ -12,8 +12,7 @@ A visual example of both of the color schemes:
 
 Light:            |  Dark:
 :-------------------------:|:-------------------------:
-![image](https://user-images.githubusercontent.com/52721603/205442589-756ef3ba-9ca8-4079-b18e-e1ced2fb1735.png)  |  ![image](https://user-images.githubusercontent.com/52721603/205442666-d2105d6f-eb39-4ec8-a2fa-c494539c8ad0.png)
-
+[[images/colorscheme/colorscheme_light.png]] | [[images/colorscheme/colorscheme_dark.png]]
 
 ## API Usage
 

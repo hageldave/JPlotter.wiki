@@ -4,11 +4,11 @@ The idea behind the debugging tool is to provide an easy way to manipulate and v
 The debugger should be both easy to use and extendable for possibly new or modified renderers/renderables.  
 How this goal is achieved will be described later on.
 
-# How to instantiate the debugging tool 
+# How to instantiate the debugging tool
 
 Here is a short example on how to use the debugging tool in JPlotter.
 
-![image](https://user-images.githubusercontent.com/52721603/201929928-248642b7-e414-4710-81ad-c34f9a5e024f.png)
+[[images/debugger/Debugger.png]]\
 
 ### Instantiating the debugger with a single canvas
 
@@ -42,7 +42,7 @@ for(double[] entry: dataB){
 // use a coordinate system for display
 CoordSysRenderer coordsys = new CoordSysRenderer();
 coordsys.setCoordinateView(-1,-1,1,1);
-// set the content renderer of the coordinate system 
+// set the content renderer of the coordinate system
 // we want to render Points objects
 PointsRenderer content = new PointsRenderer();
 content.addItemToRender(pointsB).addItemToRender(pointsA);
@@ -77,6 +77,7 @@ SwingUtilities.invokeLater(()->{
 // instantiating the debugger (this is the interesting part)
 DebuggerUI debugger = new DebuggerUI(canvas);
 ```
+
 ### Instantiating the debugger with multiple canvases at once
 
 The debugger also supports handling multiple canvases in one window. Therefore, an array containing the canvases has to be passed to the DebuggerUIs' constructor.
@@ -85,12 +86,11 @@ The debugger also supports handling multiple canvases in one window. Therefore, 
 DebuggerUI debuggerUI = new DebuggerUI(canvasCollection.toArray(new JPlotterCanvas[0]));
 ```
 
-![image](https://user-images.githubusercontent.com/52721603/201947401-34b2369d-c94d-4f99-853e-ab99b943086f.png)
+[[images/debugger/panelswitcher.png]]\
 
+# How to use the debugging tool
 
-# How to use the debugging tool 
-
-![image](https://user-images.githubusercontent.com/52721603/201948173-43e41908-a781-46bd-9700-57513ef19a8c.png)
+[[images/debugger/Lines.png]]\
 
 The debuggers window is basically split into two sections. The tree menu on the left, and the "manipulation" area on the right.
 The section on the right will be updated when a new renderer/renderable is selected, where its properties can then be manipulated.  
