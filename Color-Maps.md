@@ -15,7 +15,7 @@ Since it's hard to get an idea of how these look like just by their names, they 
 [[images/colormaps/S_VIRIDIS.png]]\
 [[images/colormaps/S_BEACH.png]]\
 [[images/colormaps/S_RAINBOW.png]]\
-[[images/colormaps/S_TERRAIN.png]]
+[[images/colormaps/S_TERRAIN.png]]\
 [[images/colormaps/S_CET_C1.png]]\
 [[images/colormaps/S_CET_CBL1.png]]\
 [[images/colormaps/S_CET_CBL2.png]]\
@@ -38,7 +38,7 @@ Since it's hard to get an idea of how these look like just by their names, they 
 [[images/colormaps/D_CET_D04.png]]\
 [[images/colormaps/D_CET_D07.png]]\
 [[images/colormaps/D_CET_D11.png]]\
-[[images/colormaps/D_CET_D13.png]]\
+[[images/colormaps/D_CET_D13.png]]
 
 ### Qualitative (Categorical) Color Maps
 
