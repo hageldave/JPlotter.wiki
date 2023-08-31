@@ -70,6 +70,8 @@ new CoordSysViewSelector(canvas, coordsys) {
 }.register();
 ```
 
+However, the helper class `CoordSysRectangleZoom` has been implemented to make this use case easier.
+
 ### Future API enhancements
 
 The interaction APIs are currently being reworked to allow more flexible key masks.
