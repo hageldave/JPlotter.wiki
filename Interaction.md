@@ -114,4 +114,73 @@ canvas.asComponent().addMouseListener(new MouseAdapter() {
 });
 ```
 
-The code above will color the line segment that was clicked on with a red color. 
+The code above will color the line segment that was clicked on with a red color.
+
+### Selecting renderables via Rectangle Selection
+
+The `CoordSysViewSelector` class can also be used to select renderables via a rectangle selection.  
+One example of how to use the `CoordSysViewSelector` class to select renderables is shown below.  
+In this case the `CoordSysViewSelector` class is used to select points in a scatterplot. This can be used for other renderables too.
+
+```java
+// This is the setup of a simple scatterplot
+int numPointSamples = 400;
+double[] pointsX = new double[numPointSamples];
+double[] pointsY = new double[numPointSamples];
+for(int i=0; i<numPointSamples; i++){
+	double x = Math.random()*2-1;
+	double y = Math.random()*2-1;
+	pointsX[i]=x;  pointsY[i]=y;
+}
+
+Points scatterPoints = new Points(DefaultGlyph.CROSS);
+for(int i=0; i<numPointSamples; i++){
+	scatterPoints.addPoint(pointsX[i], pointsY[i]).setColor(Color.BLUE.getRGB());
+}
+
+CoordSysRenderer coordsys = new CoordSysRenderer();
+CompleteRenderer content = new CompleteRenderer();
+coordsys.setContent(content.addItemToRender(scatterPoints));
+
+JPlotterCanvas canvas = new BlankCanvas();
+canvas.setRenderer(coordsys);
+
+// Here the point selection is happening
+new CoordSysViewSelector(canvas,coordsys, new KeyMaskListener(0)) {
+	@Override
+	public void areaSelected(double minX, double minY, double maxX, double maxY) {
+		// Intersecting points can be found by using the getIntersectingPoints(Rectangle2D) method of the Points class
+		List<Points.PointDetails> intersectingPoints =
+			scatterPoints.getIntersectingPoints(new Rectangle2D.Double(minX, minY, maxX-minX, maxY-minY));
+		for (Points.PointDetails point : intersectingPoints) {
+			point.setColor(Color.RED);
+		}
+}
+}.register();
+```
+
+### Selecting renderables via Rope Selection
+
+Similarly a selection via rope selection can be done.
+The main difference being that
+
+```java
+// The setup of the scatterplot is the same as above.
+// ...
+
+// Here the point selection via rope selection is happening
+// Highlighted points are colored in red
+new CoordSysRopeSelection(canvas,coordsys, new KeyMaskListener()) {
+	@Override
+	public void areaSelected(Path2D selectedArea) {
+		for (Points.PointDetails point: scatterPoints.getPointDetails()) {
+			if (selectedArea.contains(point.location)) {
+				point.setColor(Color.RED);
+			}
+		}
+	}
+}.register();
+```
+
+A possible application of the rope selection is shown below:  
+![text](images/rope_selection.png)
