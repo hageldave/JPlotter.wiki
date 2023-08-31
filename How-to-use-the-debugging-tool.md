@@ -8,7 +8,7 @@ How this goal is achieved will be described later on.
 
 Here is a short example on how to use the debugging tool in JPlotter.
 
-[[images/debugger/Debugger.png]]
+![text](images/debugger/Debugger.png)
 
 ### Instantiating the debugger with a single canvas
 
@@ -86,15 +86,16 @@ The debugger also supports handling multiple canvases in one window. Therefore, 
 DebuggerUI debuggerUI = new DebuggerUI(canvasCollection.toArray(new JPlotterCanvas[0]));
 ```
 
-[[images/debugger/panelswitcher.png]]
+![text](images/debugger/panelswitcher.png)
 
 # How to use the debugging tool
 
-[[images/debugger/Lines.png]]
+![text](images/debugger/Lines.png)
 
 The debuggers window is basically split into two sections. The tree menu on the left, and the "manipulation" area on the right.
 The section on the right will be updated when a new renderer/renderable is selected, where its properties can then be manipulated.  
 There's also a "additional information" section at the bottom where properties are displayed that can't be manipulated in a useful way.
+Global actions, like exporting the canvas, can be found in the tab of the canvas (e.g., BlankCanvasFallback in the screenshot).
 
 # How it works internally
 
