@@ -106,6 +106,8 @@ canvas.asComponent().addMouseListener(new MouseAdapter() {
 		// get picked obj
 		int id = canvas.getPixel(e.getX(), e.getY(), true, 3);
 		Lines lines = picking.lookup(id);
+		if(lines==null) 
+			return;
 		// highlight
 		lines.getSegments().forEach(s->s.setColor(Color.RED));
 		// bring to front
