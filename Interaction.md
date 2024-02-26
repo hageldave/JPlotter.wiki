@@ -153,13 +153,14 @@ canvas.setRenderer(coordsys);
 new CoordSysViewSelector(canvas,coordsys, new KeyMaskListener(0)) {
 	@Override
 	public void areaSelected(double minX, double minY, double maxX, double maxY) {
-		// Intersecting points can be found by using the getIntersectingPoints(Rectangle2D) method of the Points class
-		List<Points.PointDetails> intersectingPoints =
-			scatterPoints.getIntersectingPoints(new Rectangle2D.Double(minX, minY, maxX-minX, maxY-minY));
+		Rectangle2D area = new Rectangle2D.Double(minX, minY, maxX-minX, maxY-minY)
+		// find intersecting points with getIntersectingPoints(Rectangle2D)
+		List<Points.PointDetails> intersectingPoints = scatterPoints.getIntersectingPoints(area);
 		for (Points.PointDetails point : intersectingPoints) {
 			point.setColor(Color.RED);
 		}
-}
+		canvas.scheduleRepaint();
+	}
 }.register();
 ```
 
@@ -182,6 +183,7 @@ new CoordSysRopeSelection(canvas,coordsys, new KeyMaskListener()) {
 				point.setColor(Color.RED);
 			}
 		}
+		canvas.scheduleRepaint();
 	}
 }.register();
 ```
