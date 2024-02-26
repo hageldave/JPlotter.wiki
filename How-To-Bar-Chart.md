@@ -82,7 +82,7 @@ DoubleFunction<Color> colormap =  (val) -> {
 };
 
 // make the barchart
-BarChart barchart = new BarChart(false, AlignmentConstants.HORIZONTAL);
+BarChart barchart = new BarChart(true, AlignmentConstants.HORIZONTAL);
 for(int i=0; i<cases.length; i++) {
    BarGroup group = new BarGroup();
    group.addBarStack(0, scores[i], colormap.apply(scores[i]), cases[i]);
