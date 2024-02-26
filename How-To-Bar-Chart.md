@@ -69,7 +69,7 @@ SwingUtilities.invokeLater(()->{
 
 ## The new way (using a dedicated class)
 
-![howto_barchart](https://github.com/hageldave/JPlotter/assets/2974361/e38e4e01-fc14-4cde-bc08-1adf46daf50f)
+[[images/howto_barchart-new.png]]
 
 ```java
 // have some data
@@ -104,3 +104,11 @@ SwingUtilities.invokeLater(()->{
    frame.setVisible(true);
 });
 ```
+
+The BarChart class is quite versatile, it can also group and stack bars.
+Here is an example:
+
+[[images/stacked_histogram_iris.png]]
+
+
+
