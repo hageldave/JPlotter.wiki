@@ -1,5 +1,7 @@
 # How To Create a Bar Chart
-Here is a short example on how to create and display a bar chart.
+Here is a short example on how to create and display a bar chart. 
+
+## The old and improvised way
 
 [[images/howto_barchart.png]]
 
@@ -59,6 +61,44 @@ frame.setTitle("barchart");
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 canvas.addCleanupOnWindowClosingListener(frame);
 // make visible on AWT event dispatch thread
+SwingUtilities.invokeLater(()->{
+   frame.pack();
+   frame.setVisible(true);
+});
+```
+
+## The new way (using a dedicated class)
+
+![howto_barchart](https://github.com/hageldave/JPlotter/assets/2974361/e38e4e01-fc14-4cde-bc08-1adf46daf50f)
+
+```java
+// have some data
+String[] cases = {"A","B","C","D1","D2*"};
+double[] scores = IntStream.range(0, cases.length)
+   .mapToDouble(i->Math.random()).toArray();
+DoubleFunction<Color> colormap =  (val) -> {
+   int red=0xff_e41a1c, blue=0xff_377eb8;
+   return val < 0.5 ? new Color(red):new Color(blue);
+};
+
+// make the barchart
+BarChart barchart = new BarChart(false, AlignmentConstants.HORIZONTAL);
+for(int i=0; i<cases.length; i++) {
+   BarGroup group = new BarGroup();
+   group.addBarStack(0, scores[i], colormap.apply(scores[i]), cases[i]);
+   barchart.addData(group);
+}
+// only single bar per group, no need for gap
+barchart.getBarRenderer().setBargroupGap(0);
+// select view automatically to fit all bars
+barchart.alignBarRenderer();
+barchart.getBarRenderer().setxAxisLabel("Score");
+
+// boilerplate code to put the component in a frame and show it
+JFrame frame = new JFrame();
+barchart.getCanvas().asComponent().setPreferredSize(new Dimension(500, 300));
+frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+frame.getContentPane().add(barchart.getCanvas().asComponent());
 SwingUtilities.invokeLater(()->{
    frame.pack();
    frame.setVisible(true);
