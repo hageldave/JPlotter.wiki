@@ -3,13 +3,19 @@ Impressions on what can be done with JPlotter and how it looks like.
 Most of the visualizations shown here are from the [test directory](https://github.com/hageldave/JPlotter/tree/master/jplotter/src/test/java/hageldave/jplotter) 
 of JPlotter which contains examples and proof of concept code. Feel free to run these little programs yourself, if possible a maven exec command is supplied.
 
-_Notice for Mesa 3D driver users_:
-You might need to start any of the visualizations with a [GL version override](https://www.mesa3d.org/envvars.html). This can be done by prepending ```MESA_GL_VERSION_OVERRIDE=3.3``` to the maven command. This depends whether your driver reports the highest possible version by default or a version lower than 3.3.
+_Notice for Wayland display server users_:
+When your display server is Wayland, LWJGL switches to a different GL function provider (by default) than under an X11 server. 
+When this happens, AWT/Swing cannot communicate with the OpenGL context. 
+To prevent this, the system property `org.lwjgl.opengl.contextAPI` has to be set to `native`. This property can be provided to the JVM like so:
+```bash
+java -Dorg.lwjgl.opengl.contextAPI=native ....`
+```
 
 ### [Iris Dataset](https://archive.ics.uci.edu/ml/datasets/iris) - Scatter Plot Matrix
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IrisViz"```
 
-optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS)
+optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS)  
+with Wayland add: ```-Dorg.lwjgl.opengl.contextAPI=native```
 
 [[images/iris_viz.png]]\
 [_SVG export_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/iris_export.svg?sanitize=true)
@@ -17,7 +23,8 @@ optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback renderin
 ### 2D Vector Field
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.VectorFieldViz"```
 
-optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS)
+optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS)  
+with Wayland add: ```-Dorg.lwjgl.opengl.contextAPI=native```
 
 [[images/vectorfield_viz.png]]\
 [_SVG export_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/vectorfield_export.svg?sanitize=true)
@@ -25,7 +32,8 @@ optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback renderin
 ### Contour (Iso) Lines
 ```mvn test exec:java -D"exec.classpathScope"="test" -D"exec.mainClass"="hageldave.jplotter.IsolinesViz"```
 
-optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS). **!Decreases performance notably!**
+optionally add: ```-Dexec.args="jplotter_fallback=true"``` for fallback rendering mode (e.g. MacOS). **!Decreases performance notably!**  
+with Wayland add: ```-Dorg.lwjgl.opengl.contextAPI=native```
 
 [[images/isolines_viz.png]]\
 [_SVG export (1.3MB)_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/contour_export.svg?sanitize=true)
