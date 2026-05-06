@@ -37,3 +37,14 @@ with Wayland add: ```-Dorg.lwjgl.opengl.contextAPI=native```
 
 [[images/isolines_viz.png]]\
 [_SVG export (1.3MB)_](https://raw.githubusercontent.com/wiki/hageldave/JPlotter/svg/contour_export.svg?sanitize=true)
+
+
+# Projects/Prototypes
+Impressions of projects and prototypes that use JPlotter, but cannot be executed as demos.
+
+### Hurricane Isabel Dataset
+The Hurricane Isabel Dataset has been introduced with the [IEEE Visualization 2004 Contest](http://vis.computer.org/vis2004contest/data.html). It is a simulation of hurricane Isabel with data points on a 3D grid with time varying attributes (such as temperature, velocity, pressure,...).
+This data has been embedded into a 2D projection with tSNE (for the purpose of [this paper](https://arxiv.org/abs/2408.04129)).
+Shown in the video below, is an application to explore the embeddings per time step and relate regions in the embedding to their related spatial context.
+ 
+[[videos/tsne-isabel-explorer.mp4]]
