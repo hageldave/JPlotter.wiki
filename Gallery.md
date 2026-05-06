@@ -48,10 +48,6 @@ This data has been embedded into a 2D projection with tSNE (for the purpose of [
 Shown in the video below, is an application to explore the embeddings per time step and relate regions in the embedding to their related spatial context. 
 There are 25 million points in the scatter plot that shows the tSNE embedding. 
 Brushing over areas with less than 1 million points and linking to the other view is possible, but larger selections have longer refresh rates that result in stuttering.
- 
-[[videos/tsne-isabel-explorer.mp4]]
-
-https://raw.githubusercontent.com/wiki/hageldave/JPlotter/videos/tsne-isabel-explorer.mp4
 
 https://github.com/user-attachments/assets/15b21cc0-4b9e-4bfb-b208-1826687297da
 
