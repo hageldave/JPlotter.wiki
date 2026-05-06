@@ -45,6 +45,14 @@ Impressions of projects and prototypes that use JPlotter, but cannot be executed
 ### Hurricane Isabel Dataset
 The Hurricane Isabel Dataset has been introduced with the [IEEE Visualization 2004 Contest](http://vis.computer.org/vis2004contest/data.html). It is a simulation of hurricane Isabel with data points on a 3D grid with time varying attributes (such as temperature, velocity, pressure,...).
 This data has been embedded into a 2D projection with tSNE (for the purpose of [this paper](https://arxiv.org/abs/2408.04129)).
-Shown in the video below, is an application to explore the embeddings per time step and relate regions in the embedding to their related spatial context.
+Shown in the video below, is an application to explore the embeddings per time step and relate regions in the embedding to their related spatial context. 
+There are 25 million points in the scatter plot that shows the tSNE embedding. 
+Brushing over areas with less than 1 million points and linking to the other view is possible, but larger selections have longer refresh rates that result in stuttering.
  
 [[videos/tsne-isabel-explorer.mp4]]
+
+https://raw.githubusercontent.com/wiki/hageldave/JPlotter/videos/tsne-isabel-explorer.mp4
+
+https://github.com/user-attachments/assets/15b21cc0-4b9e-4bfb-b208-1826687297da
+
+
